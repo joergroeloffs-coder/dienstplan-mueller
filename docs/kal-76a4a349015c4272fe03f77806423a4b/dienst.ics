@@ -408,13 +408,13 @@ DESCRIPTION:KW 47/2026\, Stand: 2026-11-19 14:10\, Datei: 47KW2026 3. Änderung.
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2026-W49@wdr-besatzungsliste
-DTSTAMP:20261105T061400Z
-LAST-MODIFIED:20261105T061400Z
-SEQUENCE:2
+DTSTAMP:20261124T135400Z
+LAST-MODIFIED:20261124T135400Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261205
 SUMMARY:Dienst auf SCHLESWIG - HOLSTEIN
-DESCRIPTION:KW 49/2026\, Stand: 2026-11-05 06:14\, Datei: 49KW2026 2. Änderung.pdf\n\nBesatzung:\nNK Hellmann\, Johann-Eck\nNEO Donau\, Markus\nTLM Erichsen\, Torge\nTWO Wassmann\, Simon\nNWB Matthiesen\, Stephan\nNWB Wendt\, Katja\nNWB* Müller\, Jan\nAz Döhmen\, Simon\n\nVorwoche (steigt aus):\nNK Helms\, Leander\nNEO Schäfer\, Hagen\nTLM Kohn\, Marco\nGSM Petersen\, Dennis\nNWB Porath\, Ingo\nNWB Hansen\, Frithjof\nNWB* Benmerad\, Reda
+DESCRIPTION:KW 49/2026\, Stand: 2026-11-24 13:54\, Datei: 49KW2026 3. Änderung.pdf\n\nBesatzung:\nNK Hellmann\, Johann-Eck\nNEO Donau\, Markus\nTLM Erichsen\, Torge\nTWO Wassmann\, Simon\nNWB Matthiesen\, Stephan\nNWB Wendt\, Katja\nNWB* Müller\, Jan\n\nVorwoche (steigt aus):\nNK Helms\, Leander\nNEO Schäfer\, Hagen\nTLM Kohn\, Marco\nGSM Petersen\, Dennis\nNWB Porath\, Ingo\nNWB Hansen\, Frithjof\nNWB* Benmerad\, Reda
 END:VEVENT
 BEGIN:VEVENT
 UID:dienstplan-2026-W51@wdr-besatzungsliste
