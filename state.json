@@ -1,18 +1,4 @@
 {
-  "2026-W36": {
-    "besatzung_text": null,
-    "category": "Freie Tage",
-    "date_from": "2026-08-28",
-    "date_to": "2026-09-04",
-    "farbe_schiff": null,
-    "file": "36KW2026 5. Änderung.pdf",
-    "mtime": "2026-09-02 17:17",
-    "nachbar_links": "URLAUB",
-    "rang": "NWB*",
-    "revision": 5,
-    "sequence": 0,
-    "summary": "Freie Tage"
-  },
   "2026-W37": {
     "besatzung_text": null,
     "category": "Freie Tage",
