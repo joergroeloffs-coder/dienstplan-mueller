@@ -281,16 +281,19 @@
     "vorgaenger_text": "NK Hinrichsen, Jesper\nNEO Silberstein, Thimo\nTLM Andresen, Dieter\nTWB Peters, Harro\nNWB Hansen, Kay\nNWB Petersen, Ralf\nNWB* Ben Saber, Sami"
   },
   "2027-W02": {
-    "category": null,
-    "date_from": null,
-    "date_to": null,
+    "besatzung_text": null,
+    "category": "Freie Tage",
+    "date_from": "2027-01-08",
+    "date_to": "2027-01-15",
     "farbe_schiff": null,
-    "file": null,
-    "mtime": null,
-    "nachbar_links": null,
-    "rang": null,
-    "sequence": 0,
-    "summary": null
+    "file": "02KW2027.pdf",
+    "mtime": "2026-12-15 06:04",
+    "nachbar_links": "Freie Tage",
+    "rang": "NWB*",
+    "revision": 0,
+    "sequence": 1,
+    "summary": "Freie Tage",
+    "vorgaenger_text": null
   },
   "2027-W03": {
     "category": null,
